@@ -1,0 +1,134 @@
+
+
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+
+}
+
+body {
+    margin: 10px;
+    margin-top: 100px;
+    padding: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background: url('BG_15.jpg') no-repeat;
+    background-size: cover;
+    background-position: center;
+    font-size: larger;
+}
+
+
+
+header{
+    background-color:#b98a68;
+    color: rgb(255, 255, 255);
+    padding:20px;
+    font-size: large;
+    text-align: center;
+    display: flex;
+    position: fixed;
+    justify-content: space-between;
+    top: 0;
+    left: 0;
+    width: 100%;
+    align-items: center;
+    background: transparent;
+    border-radius: 10px;
+    border: 2px solid rgba(255, 255, 255, .2);
+    backdrop-filter: blur(20px);
+    box-shadow: 0 0 10px rgba(0, 0, 0, .2);
+ 
+ }
+ footer{
+   background-color:#b98a68;
+    color: rgb(255, 255, 255);
+    padding:10px;
+    bottom: 0;
+    font-size: large;
+    text-align: center;
+    position: fixed;
+    justify-content: space-between;
+    width: 100%;
+    align-items: center;
+    background: transparent;
+    border-radius: 10px;
+    border: 2px solid rgba(255, 255, 255, .2);
+    backdrop-filter: blur(20px);
+    box-shadow: 0 0 10px rgba(0, 0, 0, .2);
+ }
+ a{
+    color: white;
+    text-decoration-line: none;
+ }
+ a:hover{
+    color: black;
+ }
+
+ .Login{
+   margin-left: 590px;
+  
+}
+
+ li{
+    display: inline;
+    margin: 20px;
+ }
+ .i{
+    margin: 10px;
+    padding: 10px;
+ }
+ 
+ #logo_picture{
+    text-align: center;
+    margin: 40px;
+ }
+ .logo{
+    width: 250px;
+    height: 250px;
+    display: inline;
+    margin: 20px;
+    
+ }
+ .dropdown {
+    position: relative;
+    display: inline-block;
+ }
+ .dropdown-content {
+    display: none;
+    position: absolute;
+    background-color: #f9f9f9;
+    min-width: 200px;
+    box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2);
+    z-index: 1;
+ }
+ .dropdown-content a {
+    color: black;
+    padding: 12px 16px;
+    text-decoration: none;
+    display: block;                    
+ }
+ .dropdown-content a:hover {
+    background-color: #f1f1f1;
+ }
+ .dropdown:hover .dropdown-content {
+    display: block;
+ }
+
+h2 {
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+h3 {
+   margin: 10px;
+}
+.mission li{
+   display:block;
+   margin-left: 5%;
+   display: list-item;
+}

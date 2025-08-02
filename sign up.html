@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign Up</title>
+    <link rel="stylesheet" href="sign_up.css">
+</head>
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" integrity="sha512-SnH5WK+bZxgPHs44uWIX+LLJAJ9/2PkPKZ5QiAj6Ta86w+fsb2TkcmfRyVX3pBnMFcV7oQPJkl9QevSCWr3W6A==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+<header>
+    <nav>
+        <ul>
+            <li class="active"><a href="index.html" >Home     <i class="fas fa-home icon"></i></a></li>
+            <div class="dropdown">
+                <li><a href="index.html" >Brands     <i class="fas fa-tag icon"></i> </a></li>
+                    <div class="dropdown-content">
+                        <a href="chanel.html">Chanel</a>
+                        <a href="dior.html">Dior</a>
+                        <a href="gucci.html">Gucci</a>
+                        <a href="tom_ford.html">Tom Ford</a>
+                        <a href="hermes.html">Hermes</a>
+                        <a href="YSL.html">Yves Sainit Laurent</a>
+                        <a href="lancome.html">Lancome</a>
+                     </div>
+        </div>
+            <li><a href="mens.html" >Men     <i class="fas fa-male icon"></i> </a></li>
+            <li><a href="women.html" >Women     <i class="fas fa-female icon"></i> </a></li>
+            <li><a href="contact_us.html" >Contact Us     <i class="fas fa-envelope icon"></i> </a></li>
+            <li><a href="about_us.html" >About Us     <i class="fas fa-info-circle icon"></i></a></li>
+            <li ><a href="login.html" class="Login">Login     <i class="fas fa-sign-in-alt icon"></i></a></li>
+            
+        </ul>
+    </nav>
+</header>
+<body>
+    <div class="form">
+        <form action="#">
+            <h1>Sign Up</h1>
+            
+            <input type="text" placeholder="Username" id="username" name="username" required>
+            <div class="user">
+                    <i class="fa-solid fa-user"></i>
+            </div>
+            
+            <input type="email" placeholder="Email" id="email" name="email" required>
+            <div class="email">
+                    <i class="fa-regular fa-envelope"></i>
+            </div>
+
+            
+            <input type="password" placeholder="Password" id="password" name="password" required>
+            <div class="password">
+                    <i class="fa-solid fa-lock"></i>
+           </div>
+
+            <input type="password" placeholder="Confirm Password" id="confirm-password" name="confirm-password" required>
+            <div class="confirm-password">
+                    <i class="fa-solid fa-lock"></i>
+            </div>
+            <button type="submit">Sign Up</button>
+            <div class="login-link">
+                <p> Don't have an account ?
+                <a href="login.html">Login</a> </p>
+            </div>
+        </form>
+    </div>
+
+</body>
+</html>

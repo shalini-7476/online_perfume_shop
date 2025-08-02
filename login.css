@@ -1,0 +1,232 @@
+
+
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+
+}
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background: url('w1.gif') no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+
+
+header{
+   background-color:#b98a68;
+   color: rgb(255, 255, 255);
+   padding:20px ;
+   font-size: large;
+   text-align: center;
+   display: flex;
+   position: fixed;
+   justify-content: space-between;
+   top: 0;
+   left: 0;
+   width: 100%;
+   align-items: center;
+   background: transparent;
+   border-radius: 10px;
+   
+   border: 2px solid rgba(255, 255, 255, .2);
+   backdrop-filter: blur(20px);
+   box-shadow: 0 0 10px rgba(0, 0, 0, .2);
+
+}
+
+a{
+   color: whitesmoke;
+   text-decoration-line: none;
+}
+a:hover{
+   color: black;
+}
+.Login{
+   margin-left: 650px;
+}
+
+.Sign_up{
+   margin-left: 460px;
+   margin-right: -100px;
+}
+li{
+   display: inline;
+   margin: 20px;
+}
+.i{
+   margin: 10px;
+   padding: 10px;
+}
+
+#logo_picture{
+   text-align: center;
+   margin: 40px;
+}
+.logo{
+   width: 250px;
+   height: 250px;
+   display: inline;
+   margin: 20px;
+   
+}
+.dropdown {
+   position: relative;
+   display: inline-block;
+}
+.dropdown-content {
+   display: none;
+   position: absolute;
+   background-color: #f9f9f9;
+   min-width: 200px;
+   box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2);
+   z-index: 1;
+}
+.dropdown-content a {
+   color: black;
+   padding: 12px 16px;
+   text-decoration: none;
+   display: block;                    
+}
+.dropdown-content a:hover {
+   background-color: #f1f1f1;
+}
+.dropdown:hover .dropdown-content {
+   display: block;
+}
+
+
+.title{
+   height: 550px;
+   background: url('BG_7.jpg') no-repeat;
+   background-size: cover;
+   background-position:center;
+   text-align: left;
+}
+
+h3{
+   font-size:100px;
+   padding: 112px;
+   font-family: Lucida Calligraphy;
+   color:whitesmoke;
+}
+
+.wrapper{
+    width: 420px;
+    background: transparent;
+    color: aliceblue ;
+    border-radius: 10px;
+    padding: 30px 40px;
+    border: 2px solid rgba(255, 255, 255, .2);
+    backdrop-filter: blur(20px);
+    box-shadow: 0 0 10px rgba(0, 0, 0, .2);
+}
+
+.wrapper h1 {
+    font-size: 36px;
+    text-align: center;
+}
+.wrapper input-box{
+    position: relative;
+    width: 100%;
+    height: 50px;
+    background-color: antiquewhite
+    margin: 30px ;
+
+ }
+ .input-box input{
+    width: 100%;
+    height: 100%;
+    background: transparent;
+    border: none;
+    outline: none;
+    border: 2px solid rgba(255, 255, 255, .2);
+    border-radius: 40px;
+    font-size: 16px;
+    color: #fff;
+    padding: 20px 45px 20px 20px;
+    margin: 5px;
+ }
+
+ .input-box input::placeholder{
+    color: aliceblue;
+ }
+ .password {
+    position: absolute;
+    right:15%;
+    top: 50%;
+    transform: translateY(-70%);
+    font-size: 20px;
+ }
+ .user {
+    position: absolute;
+    right:15%;
+    top: 50%;
+    transform: translateY(-390%);
+    font-size: 20px;
+ }
+ .wrapper .remember-forget{
+    display: flex;
+    justify-content: space-between;
+    font-size: 14.5px;
+    margin: 10px;
+    
+
+ }
+
+ .remember-forgrt label input{
+    accent-color:#fff ;
+    margin-right: 3px;
+
+ }
+
+ .remember-forget a{
+    color: #fff;
+    text-decoration: none;
+ }
+
+ .remember-forget a:hover{
+    text-decoration: underline;
+ }
+
+ .wrapper .button{
+    width: 100%;
+    height: 45px;
+    background: #fff;
+    border:none;
+    outline: none;
+    border-radius: 40px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, .1);
+    cursor:pointer;
+    font-size: 16px;
+    color: #333;
+    font-weight: 600;
+ }
+ .wrapper .button:hover{
+   background-color: rgb(56, 49, 49);
+   color: aliceblue;
+ }
+
+ .wrapper .register-link{
+    font-size: 14.5px;
+    text-align: center;
+    margin: 20px 0 15px;
+ }
+
+ .sign_up-link p a{
+    color: #fff;
+    text-decoration: none;
+    font-weight: 600;
+
+ }
+
+ .sign_up-link p a:hover{
+    text-decoration: underline;
+    color: #fff;
+ }
+ 

@@ -1,0 +1,190 @@
+
+
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background: url('BG_11.avif') no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+
+
+
+header{
+    background-color:#b98a68;
+    color: rgb(255, 255, 255);
+    padding: 15px;
+    font-size: large;
+    text-align: center;
+    display: flex;
+    position: fixed;
+    justify-content: space-between;
+    top: 0;
+    left: 0;
+    width: 100%;
+    align-items: center;
+    background: transparent;
+    border-radius: 10px;
+    border: 2px solid rgba(255, 255, 255, .2);
+    backdrop-filter: blur(20px);
+    box-shadow: 0 0 10px rgba(0, 0, 0, .2);
+ 
+ }
+ 
+ a{
+    color: whitesmoke;
+    text-decoration-line: none;
+ }
+ a:hover{
+    color: black;
+ }
+
+ .Login{
+   margin-left: 600px;
+   margin-right: 50px;
+}
+ .Sign_up{
+    margin-left: 460px;
+    margin-right: -100px;
+ }
+ li{
+    display: inline;
+    margin: 20px;
+ }
+ .i{
+    margin: 10px;
+    padding: 10px;
+ }
+ 
+ #logo_picture{
+    
+    margin: 40px;
+ }
+ .logo{
+    width: 250px;
+    height: 250px;
+    display: inline;
+    margin: 20px;
+    
+ }
+ .dropdown {
+    position: relative;
+    display: inline-block;
+ }
+ .dropdown-content {
+    display: none;
+    position: absolute;
+    background-color: #f9f9f9;
+    min-width: 200px;
+    box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2);
+    z-index: 1;
+ }
+ .dropdown-content a {
+    color: black;
+    padding: 12px 16px;
+    text-decoration: none;
+    display: block;                    
+ }
+ .dropdown-content a:hover {
+    background-color: #f1f1f1;
+ }
+ .dropdown:hover .dropdown-content {
+    display: block;
+ }
+
+ .Login{
+   margin-left: 595px;
+   margin-right: 50px;
+}
+form{
+    width: auto;
+    height: 100%;
+    background: transparent;
+    color: aliceblue ;
+    border-radius: 10px;
+    padding: 30px 40px;
+    border: 2px solid rgba(255, 255, 255, .2);
+    backdrop-filter: blur(20px);
+    box-shadow: 0 0 10px rgba(0, 0, 0, .2);
+    display: flex;
+    flex-direction: column;
+    margin: 100px;
+}
+
+h2 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+
+label {
+    accent-color:#fff ;
+    margin-right: 30px;
+}
+
+input, textarea {
+    width: auto;
+    height: 72px;
+    background: transparent;
+    border: none;
+    outline: none;
+    border: 2px solid rgba(255, 255, 255, .2);
+    border-radius: 40px;
+    font-size: 16px;
+    color: #fff;
+    padding: 20px 45px 20px 20px;
+    margin: 5px;
+}
+.textarea{
+   height: 200px;
+}
+input::placeholder{
+    color: aliceblue;
+}
+button {
+    width: auto;
+    height: 50px;
+    background: #fff;
+    border:none;
+    outline: none;
+    border-radius: 40px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, .1);
+    cursor:pointer;
+    font-size: 16px;
+    color: #333;
+    font-weight: 600;
+    margin: 10px;
+    place-items: center
+;
+
+}
+
+button:hover {
+    background-color: rosybrown;
+}
+
+.contact li{
+   display: block;
+   font-size: large;
+}
+
+.contact li i{
+   margin-right: 27px;
+}
+.social-media i{
+   padding:20px  ;
+   font-size: large;
+   text-align: center;
+   display: inline-flex;
+   
+}

@@ -1,0 +1,117 @@
+*{
+    margin: 0px;
+    padding: 0px;
+
+}
+.header{
+    background-color:violet;
+    color: rgb(255, 255, 255);
+    padding:20px;
+    font-size: large;
+    text-align: center;
+
+}
+a{
+    color: whitesmoke;
+    text-decoration-line: none;
+}
+a:hover{
+    color: rgb(181, 20, 130);
+}
+
+li{
+    display: inline;
+    margin: 20px;
+}
+.i{
+    margin-left: 770px;
+}
+.Login{
+    margin-left: 1170px;
+}
+.logo_picture{
+    text-align: center;
+    margin: 40px;
+}
+.logo{
+    width: 250px;
+    height: 250px;
+    display: inline;
+    margin: 20px;
+    
+}
+title{
+    width: 250px;
+    height: 250px;
+}
+
+<!--Products-->
+
+.items{
+    padding: 10px 5%;
+
+}
+
+.products{
+    display: inline-flex;
+    margin: 20px;
+}
+
+.products .card{
+    width: 310px;
+    background: white;
+    box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+    border-radius: 5px;
+    padding: 5px;
+    margin-bottom: 20px;
+}
+
+.products .card img{
+    height: 250px;
+    width: 75%;
+    padding-left: 40px;
+    padding-top: 20px;
+
+}
+
+.products .card .desc{
+    padding: 5px 20px;
+
+}
+
+.products .card .p_name{
+    font-weight: 900;
+    font-size: 20px;
+    color: red;
+    padding: 0px 20px;
+    margin-top: 20px;
+}
+
+.products .card .box{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+
+}
+
+.products .card .box .price{
+    color: red;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.products .card .box .btn{
+    font-size: 13px;
+    color: tomato;
+    padding: 10px 18px ;
+    font-weight: 900;
+    border: 1px solid red;
+    border-radius: 20px;
+}
+
+.products .card .box .btn:hover{
+    cursor: pointer;
+    background-color: burlywood;
+    color: white;
+}

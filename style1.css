@@ -1,0 +1,187 @@
+*{
+    margin: 0px;
+    padding: 0px;
+
+}
+.content{
+
+    background: url('BG_7.jpg') no-repeat;
+    background-size: cover;
+    
+}
+
+header{
+    background-color: #b98a68;
+    color: rgb(255, 255, 255);
+    padding: 15px 25px;
+    text-align: center;
+    font-size: large;
+    position: fixed;
+
+}
+footer{
+    background-color:#b98a68;
+     color: rgb(255, 255, 255);
+     padding:10px;
+     bottom: 0;
+     font-size: large;
+     text-align: center;
+     position: fixed;
+     justify-content: space-between;
+     width: 100%;
+     align-items: center;
+     
+  }
+a{
+    color: whitesmoke;
+    text-decoration-line: none;
+}
+a:hover{
+    color: black;
+}
+
+li{
+    display: inline;
+    margin: 20px;
+}
+.i{
+    margin: 10px;
+    padding: 10px;
+}
+
+#logo_picture{
+    text-align: center;
+    margin: 40px;
+}
+.logo{
+    width: 250px;
+    height: 250px;
+    display: inline;
+    margin: 20px;
+    
+}
+.dropdown {
+            position: relative;
+            display: inline-block;
+        }
+.dropdown-content {
+    display: none;
+    position: absolute;
+    background-color: #f9f9f9;
+    min-width: 200px;
+    box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2);
+    z-index: 1;
+}
+.dropdown-content a {
+    color: black;
+    padding: 12px 16px;
+    text-decoration: none;
+    display: block;                    
+}
+.dropdown-content a:hover {
+    background-color: #f1f1f1;
+}
+.dropdown:hover .dropdown-content {
+    display: block;
+}
+.title{
+    height: 550px;
+    background: url('BG_10.jpg') no-repeat;
+    background-size: cover;
+    background-position:center;
+    text-align: left;
+}
+.Login{
+    margin-left: 585px;
+    margin-right: 50px;
+}
+
+h3{
+    font-size:100px;
+    padding: 112px;
+    font-family: Lucida Calligraphy;
+    color:whitesmoke;
+}
+
+.B_name{
+    padding: 20px;
+    text-align: center;
+    font-size: 90px;
+    font-weight: 500;
+    font-family: Lucida Calligraphy;
+}
+.items{
+    padding: 10px ;
+
+}
+
+.items h2{
+    text-align: center;
+    font-size: 40px;
+    font-family:Lucida Bright;
+}
+
+.products{
+   display: inline-flex;
+   margin: 20px;
+}
+
+
+.products .card{
+    width: 310px;
+    background: white;
+    box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+    border-radius: 5px;
+    padding: 5px;
+    margin-bottom: 20px;
+}
+
+.products .card img{
+    height: 250px;
+    width: 75%;
+    padding-left: 40px;
+    padding-top: 20px;
+
+}
+
+.products .card .desc{
+    padding: 5px 20px;
+    opacity: 0.8;
+}
+
+.products .card .p_name{
+    font-weight: 900;
+    font-size: 20px;
+    color: rgb(23, 5, 103);
+    padding: 0px 20px;
+    margin-top: 20px;
+}
+
+.products .card .box{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+
+}
+
+.products .card .box .price{
+    color: rgb(0, 0, 0);
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.products .card .box .btn{
+    font-size: 13px;
+    color: rgb(3, 3, 3);
+    padding: 10px 18px ;
+    font-weight: 900;
+    border: none;
+    border-radius: 20px;
+}
+
+.products .card .box .btn:hover{
+    cursor: pointer;
+    background-color: rgb(0, 0, 0);
+    color: white;
+}
